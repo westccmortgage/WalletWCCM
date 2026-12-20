@@ -704,6 +704,11 @@ export function SmartAdvisor({ lang, onLangChange }: { lang: Language; onLangCha
       <section className="sm-panel sm-wide">
         <details className="sm-acc">
           <summary>{tr('importantDisclosures')}</summary>
+          <p className="sm-fineprint sm-mt" lang="en">
+            West Coast Capital Mortgage Inc. · Company NMLS #2817729. Home mortgage inquiries in California, Florida and Texas.
+            {' '}<a href="https://westcoastcapitalinvestment.com/">Business-purpose investment review in all 50 states</a>. Options vary by lender and property.
+            {' '}<a href="https://westcoastcapitalmortgage.com/texas#texas-consumer-notice">Texas Consumer Complaint and Recovery Fund Notice</a>
+          </p>
           <p className="sm-fineprint sm-mt">{COMPLIANCE_DISCLAIMER}</p>
         </details>
       </section>

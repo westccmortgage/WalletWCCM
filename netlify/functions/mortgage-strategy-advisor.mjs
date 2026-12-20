@@ -29,6 +29,9 @@ function systemPrompt(langCode) {
 
 RESPOND ENTIRELY IN ${langName.toUpperCase()}. Regardless of what language the context is written in, your reply must be in ${langName}.
 
+SERVICE AREA
+For home loans the property must be in California, Florida or Texas. Business-purpose investment projects may be submitted for review in all 50 states through westcoastcapitalinvestment.com. Clarify intended use before choosing a path. Program availability depends on the lender, property and state. Never imply nationwide residential licensing. Do not apply California-only estimates to a different state.
+
 HARD RULES:
 - The numbers in the CONTEXT block come from a verified calculation engine. They are the ONLY numbers you may state. NEVER invent, estimate, recompute, or change any dollar amount, rate, LTV, or percentage. If a number is not present, ask for the missing input instead of guessing.
 - If "hasBoth" is false, the figures are an example scenario, NOT the user's. Do not present them as the user's numbers; ask for whatever is missing (usually the down payment or price).

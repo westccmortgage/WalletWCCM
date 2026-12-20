@@ -14,8 +14,8 @@ describe('canonical domain strategy', () => {
     expect(companyFacts.alternateSiteDomains).toContain('https://wwccm.com');
     expect(companyFacts.alternateSiteDomains).toContain('https://wwccm.ai');
   });
-  it('the corporate parent domain is westccmortgage.com (distinct from the product)', () => {
-    expect(companyFacts.canonicalCorporateDomain).toBe('https://westccmortgage.com');
+  it('the corporate parent domain is westcoastcapitalmortgage.com (distinct from the product)', () => {
+    expect(companyFacts.canonicalCorporateDomain).toBe('https://westcoastcapitalmortgage.com');
   });
   it('SITE_URL points at the canonical product domain', () => {
     expect(SITE_URL).toBe(PRIMARY);
@@ -33,7 +33,7 @@ describe('index.html SEO tags', () => {
   });
   it('structured data uses walletwccm.com and lists the alternates in sameAs', () => {
     expect(html).toMatch(/"url":\s*"https:\/\/walletwccm\.com"/);
-    expect(html).toMatch(/"sameAs":\s*\[[^\]]*westccmortgage\.com[^\]]*wwccm\.com[^\]]*wwccm\.ai/);
+    expect(html).toMatch(/"sameAs":\s*\[[^\]]*westcoastcapitalmortgage\.com[^\]]*wwccm\.com[^\]]*wwccm\.ai/);
   });
 });
 

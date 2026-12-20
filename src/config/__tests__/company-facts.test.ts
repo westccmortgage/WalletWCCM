@@ -37,7 +37,8 @@ describe('company-facts — exact owner-approved values', () => {
     expect(companyFacts.brokerLicenseYear).toBe(2009);
   });
   it('licensing scope is explicit owner configuration (CA confirmed)', () => {
-    expect(companyFacts.supportedStates).toContain('CA');
+    expect(companyFacts.supportedStates).toEqual(['CA', 'FL', 'TX']);
+    expect(companyFacts.investmentIntake).toContain('50 states');
     expect(companyFacts.licensingByState.CA.verified).toBe(true);
   });
 });

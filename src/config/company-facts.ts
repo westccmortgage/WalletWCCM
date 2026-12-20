@@ -64,9 +64,9 @@ export const companyFacts = {
 
   // --- Owner-controlled licensing scope (explicit configuration only) ---
   // California is the confirmed home state for the DRE/NMLS licenses above.
-  // Additional states must be added only with owner confirmation + verified
-  // numbers; never claim multi-state licensing from marketing copy.
-  supportedStates: ['CA'] as string[],
+  // Residential availability is separate from investment project review.
+  supportedStates: ['CA','FL','TX'] as string[],
+  investmentIntake: 'All 50 states for business-purpose review, subject to lender and property requirements.',
   licensingByState: {
     CA: {
       code: 'CA',
@@ -75,6 +75,9 @@ export const companyFacts = {
       // separate per-state number is displayed here.
       verified: true,
     },
+    // Operating markets confirmed by the owner. No unverified state license numbers.
+    FL: { code: 'FL', name: 'Florida', verified: true },
+    TX: { code: 'TX', name: 'Texas', verified: true },
   } as Record<string, StateLicensing>,
 
   // --- Domains (owner-confirmed 2026-07-12) ---
@@ -86,7 +89,7 @@ export const companyFacts = {
   alternateSiteDomains: ['https://wwccm.com', 'https://wwccm.ai'] as string[],
   // The licensed CORPORATE company site (the header brand link) — a distinct
   // entity from the advisor product above.
-  canonicalCorporateDomain: 'https://westccmortgage.com',
+  canonicalCorporateDomain: 'https://westcoastcapitalmortgage.com',
   /** A verified secure-application route, only when one is explicitly approved. */
   secureApplicationUrl: undefined as string | undefined,
 

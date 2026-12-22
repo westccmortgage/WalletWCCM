@@ -79,7 +79,7 @@ export function matchLoanPaths(p: ScenarioProfile): LoanPath[] {
     });
   }
   if (p.employmentType === 'w2' || p.incomeDocPath === 'full-doc') {
-    const jumbo = (p.purchasePrice ?? 0) > 806_500;
+    const jumbo = (p.purchasePrice ?? 0) > 855_400;
     paths.push({
       id: jumbo ? 'full-doc-jumbo' : 'full-doc',
       name: jumbo ? 'Full-Doc Jumbo' : 'Full-Doc Conventional',

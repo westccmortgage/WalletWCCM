@@ -100,7 +100,7 @@ export function profileToEngineInput(p: ScenarioProfile): CashToCloseInput {
   const doc = p.incomeDocPath;
   if (p.occupancy === 'investment' || doc === 'dscr') input.loanType = 'Non-QM';
   else if (doc === 'bank-statements' || doc === 'p-and-l' || doc === 'asset-depletion') input.loanType = 'Non-QM';
-  else if (doc === 'full-doc') input.loanType = (input.purchasePrice ?? 0) > 806_500 ? 'Jumbo' : 'Conventional';
+  else if (doc === 'full-doc') input.loanType = (input.purchasePrice ?? 0) > 855_400 ? 'Jumbo' : 'Conventional';
   if (p.occupancy === 'investment') input.occupancy = 'Investment Property';
   else if (p.occupancy === 'second') input.occupancy = 'Second Home';
   else input.occupancy = 'Primary Residence';

@@ -11,10 +11,10 @@ import type { FitLabel, LoanProgramMatch, ProgramCategory, ScenarioProfile } fro
 // guaranteed.
 // ---------------------------------------------------------------------------
 
-// 2025 conforming reference limits (one-unit). Used only to bucket loan size —
+// 2027 conforming reference limits (one-unit). Used only to bucket loan size —
 // not to promise eligibility.
-const CONFORMING_BASELINE = 806_500;
-const HIGH_BALANCE_CEILING = 1_209_750;
+const CONFORMING_BASELINE = 855_400;
+const HIGH_BALANCE_CEILING = 1_283_100;
 
 // A single, clearly-labeled planning rate so payment estimates are comparable.
 // This is an ASSUMPTION for illustration — not a quoted or invented lender rate.

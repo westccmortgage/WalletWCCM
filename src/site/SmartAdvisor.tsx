@@ -424,6 +424,12 @@ export function SmartAdvisor({ lang, onLangChange }: { lang: Language; onLangCha
         dc.preferredLanguage ? `Preferred language: ${dc.preferredLanguage}` : '',
       ].filter(Boolean);
       void submitCrmLead({ name: dc.name, email: dc.email, phone: dc.phone, message: docLines.join('\n') });
+      try {
+        const w = window as unknown as { fbq?: (...a: unknown[]) => void; gtag?: (...a: unknown[]) => void; dataLayer?: unknown[] };
+        w.fbq?.('track', 'Lead', { content_name: 'Wallet WCCM Document Review' });
+        w.gtag?.('event', 'generate_lead', { event_category: 'wallet_wccm', event_label: 'document_review' });
+        w.dataLayer?.push({ event: 'generate_lead', lead_source: 'walletwccm_doc_review' });
+      } catch { /* ignore tracking errors */ }
     }
     return res;
   }
@@ -456,6 +462,12 @@ export function SmartAdvisor({ lang, onLangChange }: { lang: Language; onLangCha
     });
     const res = await submitLead(lead);
     setResult(res);
+    try {
+      const w = window as unknown as { fbq?: (...a: unknown[]) => void; gtag?: (...a: unknown[]) => void; dataLayer?: unknown[] };
+      w.fbq?.('track', 'Lead', { content_name: 'Wallet WCCM Strategy Review' });
+      w.gtag?.('event', 'generate_lead', { event_category: 'wallet_wccm', event_label: 'strategy_review' });
+      w.dataLayer?.push({ event: 'generate_lead', lead_source: 'walletwccm_strategy' });
+    } catch { /* ignore tracking errors */ }
     pushSystem(tr('reviewSent'));
     setTimeout(() => setReviewOpen(false), 1400);
   }
